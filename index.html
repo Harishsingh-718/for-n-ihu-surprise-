@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190015">
+<title>For Ñîhü ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #190015;
+  color: white;
+  overflow: hidden;
+}
+
+.page {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  display: none;
+  position: relative;
+  overflow: hidden;
+  padding: 25px 18px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 40%, #650044 0%, #310024 45%, #120010 100%);
+}
+
+.page.active {
+  display: flex;
+  animation: pageIn 0.8s ease both;
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: scale(1.035); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 540px;
+  width: 100%;
+  padding: 32px 22px;
+  border: 1px solid rgba(255,180,220,.35);
+  border-radius: 28px;
+  background: rgba(255,255,255,.075);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 45px rgba(255,20,147,.15);
+}
+
+h1 {
+  color: #ffb8dd;
+  font-size: clamp(34px, 8vw, 55px);
+  margin: 15px 0;
+  text-shadow: 0 0 18px #ff269c;
+}
+
+h2 {
+  color: #ffd2e9;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+p {
+  color: #ffe5f2;
+  font-size: 17px;
+  line-height: 1.85;
+  margin: 14px 0;
+}
+
+.small {
+  font-size: 13px;
+  color: #ffb5d8;
+}
+
+button {
+  border: 1px solid #ffb5dd;
+  background: linear-gradient(135deg,#ff268f,#a50073);
+  color: white;
+  padding: 14px 27px;
+  border-radius: 40px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255,20,147,.5);
+  transition: transform .25s, box-shadow .25s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 30px #ff269c;
+}
+
+.big-heart {
+  font-size: 95px;
+  animation: heartbeat 1.3s infinite;
+  filter: drop-shadow(0 0 22px #ff4caa);
+}
+
+@keyframes heartbeat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+
+.rose {
+  font-size: 55px;
+  margin: 15px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+.glow {
+  animation: glowing 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowing {
+  from { text-shadow: 0 0 10px #ff6db8; }
+  to { text-shadow: 0 0 35px #ff168f, 0 0 60px #ff168f; }
+}
+
+/* Falling flower particles */
+
+.particle {
+  position: fixed;
+  top: -50px;
+  left: 0;
+  z-index: 5;
+  pointer-events: none;
+  animation: fall linear forwards;
+  will-change: transform;
+}
+
+@keyframes fall {
+  0% {
+    transform: translate3d(0,-5vh,0) rotate(0deg);
+    opacity: 0;
+  }
+  10% { opacity: .95; }
+  85% { opacity: .9; }
+  100% {
+    transform: translate3d(var(--drift),110vh,0) rotate(650deg);
+    opacity: 0;
+  }
+}
+
+.sparkle {
+  position: absolute;
+  color: #ffc5e2;
+  font-size: 16px;
+  animation: twinkle 2s infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.4); }
+}
+
+.progress {
+  position: absolute;
+  z-index: 10;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #ffc3df;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+@media(max-width:480px) {
+  .content { padding: 25px 17px; }
+  p { font-size: 16px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+  <div class="progress">A LITTLE SURPRISE • 01 / 06</div>
+  <div class="content">
+    <div class="big-heart">💗</div>
+    <p>Someone special has a little surprise waiting...</p>
+    <h1 class="glow">Hey Ñîhü!</h1>
+    <p>Yes, this little world is made just for you. 🌸</p>
+    <p>Will you open your surprise?</p>
+    <button onclick="showPage(2)">Open My Surprise 💌</button>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+  <div class="progress">A LITTLE SURPRISE • 02 / 06</div>
+  <div class="content">
+    <div class="rose">🌹 🥀 🌹</div>
+    <h1>I'm Sorry Ñîhü 🥺</h1>
+    <h2>Please forgive me...</h2>
+    <p>
+      I know you are upset with me, and I am
+      genuinely sorry if my words or actions
+      hurt you.
+    </p>
+    <p>
+      I never wanted to make you sad.
+      Your feelings are important, and I
+      should always respect them.
+    </p>
+    <p>I'm really, really sorry. ❤️</p>
+    <button onclick="showPage(3)">Read More 💗</button>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+  <div class="progress">A LITTLE SURPRISE • 03 / 06</div>
+  <div class="content">
+    <div class="rose">💐 🦋 🌷</div>
+    <h1>One Thing...</h1>
+    <p>
+      Ñîhü, I know that saying sorry is easy,
+      but understanding feelings and making
+      things better is what really matters.
+    </p>
+    <p>
+      I don't want to ignore your feelings.
+      I want to listen, understand and learn
+      from my mistakes.
+    </p>
+    <p>
+      You deserve kindness, respect and
+      happiness. 💕
+    </p>
+    <button onclick="showPage(4)">Next Surprise ➜</button>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+  <div class="progress">A LITTLE SURPRISE • 04 / 06</div>
+  <div class="content">
+    <div class="big-heart">💖</div>
+    <h1>You Are Special</h1>
+    <p>
+      Ñîhü, you are a beautiful part of my
+      little world.
+    </p>
+    <p>
+      Your smile, your talks, your cute
+      little moments and your presence
+      mean so much to me.
+    </p>
+    <p>
+      I hope I can always give you reasons
+      to smile. 🌸
+    </p>
+    <button onclick="showPage(5)">A Flower Surprise 🌹</button>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+  <div class="progress">A LITTLE SURPRISE • 05 / 06</div>
+  <div class="content">
+    <div style="font-size:55px">🌹🌸💐🌷🌺</div>
+    <h1 class="glow">For You, Ñîhü</h1>
+    <h2>One flower for every smile!</h2>
+    <p>
+      If I could send you a garden through
+      this screen, I would fill it with
+      thousands of beautiful flowers.
+    </p>
+    <p>
+      So here's a little shower of love
+      and flowers just for you! 💗
+    </p>
+    <button onclick="flowerExplosion()">Send Me Flowers 🌸</button>
+    <br>
+    <button onclick="showPage(6)">The Last Message 💌</button>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="page6">
+  <div class="progress">A LITTLE SURPRISE • 06 / 06</div>
+  <div class="content">
+    <div class="big-heart">❤️</div>
+    <h1 class="glow">LOVE YOU SO MUCH!</h1>
+    <h2>My Ñîhü 💕</h2>
+    <p>
+      Love you so much mera kutu k billu ji
+      ♥️😘😘🤟💟
+    </p>
+    <p>
+      I'm sorry for making you upset.
+      I hope this little surprise brings
+      a smile to your face.
+    </p>
+    <p>
+      You are precious. Stay happy,
+      keep smiling and never forget
+      how special you are! 🌹
+    </p>
+    <div style="font-size:35px">💗 🌸 🦋 🌷 💗</div>
+    <p class="small">A little website, made with love. ❤️</p>
+    <button onclick="flowerExplosion()">More Flowers! 🌺</button>
+  </div>
+</section>
+
+<script>
+
+// Safe page navigation
+function showPage(number) {
+  const current = document.querySelector('.page.active');
+  const next = document.getElementById('page' + number);
+
+  if (!next || current === next) return;
+
+  current.classList.remove('active');
+  next.classList.add('active');
+
+  flowerExplosion(18);
+}
+
+// Random flower and heart particles
+const decorations = [
+  '🌸','🌹','🌷','🌺','💮','🌼','💗','💕','🦋'
+];
+
+function createParticle() {
+  const particle = document.createElement('span');
+
+  particle.className = 'particle';
+  particle.textContent =
+    decorations[Math.floor(Math.random() * decorations.length)];
+
+  particle.style.left = Math.random() * 100 + 'vw';
+  particle.style.fontSize = (17 + Math.random() * 23) + 'px';
+  particle.style.animationDuration = (5 + Math.random() * 6) + 's';
+  particle.style.setProperty('--drift',
+    (Math.random() * 160 - 80) + 'px');
+
+  document.body.appendChild(particle);
+
+  particle.addEventListener('animationend', () => {
+    particle.remove();
+  });
+}
+
+// Flower burst
+function flowerExplosion(amount = 55) {
+  for (let i = 0; i < amount; i++) {
+    setTimeout(createParticle, i * 65);
+  }
+}
+
+// Gentle continuous flower rain
+setInterval(() => {
+  if (Math.random() > 0.35) {
+    createParticle();
+  }
+}, 550);
+
+// Sparkle decorations
+for (let i = 0; i < 16; i++) {
+  const sparkle = document.createElement('span');
+  sparkle.className = 'sparkle';
+  sparkle.textContent = '✦';
+  sparkle.style.left = Math.random() * 100 + 'vw';
+  sparkle.style.top = Math.random() * 100 + 'vh';
+  sparkle.style.animationDelay = Math.random() * 3 + 's';
+  document.body.appendChild(sparkle);
+}
+
+// Initial flower shower
+flowerExplosion(20);
+
+</script>
+
+</body>
+</html>
